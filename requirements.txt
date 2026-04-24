@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-openai
+langchain-groq
+langgraph
+faiss-cpu
+sentence-transformers
+python-dotenv
+pydantic
